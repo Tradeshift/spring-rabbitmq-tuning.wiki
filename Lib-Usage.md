@@ -1,6 +1,6 @@
 We have an example project in this repo that you can see how to use this lib for publishers and listeners.
 
-#### Publisher
+## Publisher
 
 This lib has a class called **RabbitTemplateHandler** and uses it is very simple.
 We just need to call the **getRabbitTemplate** method and pass the virtual host as a parameter for getting the correct bean of RabbitTemplate.
@@ -25,7 +25,7 @@ public void sendMessage(final String message) {
 }
 ```
 
-#### Listener
+## Listener
 
 To listeners is very simple too. The only thing that you need to do is annotate a method with the **RabbitListener** annotation and pass the name of **containerFactory**.
 > How do I know the name of the correct container factory for each virtual host?
