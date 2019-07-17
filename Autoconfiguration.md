@@ -42,14 +42,15 @@ spring.rabbitmq.custom.another-event.username=guest
 spring.rabbitmq.custom.another-event.password=${RABBITMQ_PASS}
 ``` 
 
-**Note**: You can disable this **disable** the autoconfiguration, to do this, use the properties below:
+## Disabling
+You can disable this **disable** the autoconfiguration, to do this, use the properties below:
 
 |                     Property                    | Value |                                                                          Definition                                                                         |
 |:-----------------------------------------------:|:-----:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | spring.rabbitmq.enable.custom.autoconfiguration | false |                    With this option you can disable the autoconfiguration and use your own configuration with other benefits of this lib                    |
 |  spring.rabbitmq.custom..rabbitTemplateBeanName |       | If you have more than 1 connection and you want to disable the autoconfiguration you need to inform the name of the RabbitTemplate bean for each connection |
 
-Ex:
+Example:
 
 ```properties
 spring.rabbitmq.enable.custom.autoconfiguration=false
