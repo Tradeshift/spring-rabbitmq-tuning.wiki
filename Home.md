@@ -1,1 +1,1 @@
-Welcome to the spring-rabbitmq-tuning wiki!
+Welcome to the Spring RabbitMQ Tuning wiki!
