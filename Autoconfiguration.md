@@ -43,7 +43,7 @@ spring.rabbitmq.custom.another-event.password=${RABBITMQ_PASS}
 ``` 
 
 ## Disabling
-You can disable this **disable** the autoconfiguration, to do this, use the properties below:
+You can **disable** the autoconfiguration, to do this, use the properties below:
 
 |                     Property                    | Value |                                                                          Definition                                                                         |
 |:-----------------------------------------------:|:-----:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------:|
