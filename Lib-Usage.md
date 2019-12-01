@@ -42,9 +42,9 @@ Example:
 ```java
 @RabbitListener(containerFactory = "some-event", queues = "${spring.rabbitmq.custom.some-event.queue}")
 @EnableRabbitRetryAndDlq(event = "some-event",
-retryWhen = { IllegalArgumentException.class, RuntimeException.class },
-discardWhen = { NullPointerException.class },
-directToDlqWhen = NumberFormatException.class)
+    retryWhen = { IllegalArgumentException.class, RuntimeException.class },
+    discardWhen = { NullPointerException.class },
+    directToDlqWhen = NumberFormatException.class)
 public void onMessage(Message message) {
     ...
 }
