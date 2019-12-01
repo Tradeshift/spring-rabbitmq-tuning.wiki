@@ -4,7 +4,7 @@ For example, until [RabbitMQ 3.8](https://github.com/rabbitmq/rabbitmq-server/pu
 
 RabbitMQ default behavior: 
 - If you didn't define the **[time-to-live](https://www.rabbitmq.com/ttl.html)** argument, RabbitMQ will try to requeue your message forever.
-- If you defined a ttl but didn't define a **[dlx](https://www.rabbitmq.com/dlx.html)**, after ttl, RabbitMQ will remove your message to the queue and you will lost the message.
+- If you defined a ttl but didn't define a **[dlx](https://www.rabbitmq.com/dlx.html)**, after ttl, RabbitMQ will remove your message to the queue and you will lose the message.
 - If you defined a ttl and a **[dlx](https://www.rabbitmq.com/dlx.html)**, after the ttl, RabbitMQ will send the message to the [**exchange**](https://medium.com/faun/different-types-of-rabbitmq-exchanges-9fefd740505d) defined in the dlx.
  
 ![Default RabbitMQ Behavior](https://i.ibb.co/CnY7K4q/Screenshot-2019-05-15-at-10-37-44.png)
