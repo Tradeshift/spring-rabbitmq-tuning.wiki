@@ -36,7 +36,7 @@ This lib also has an option to enable the **retry** and **dlq** strategy, that i
 
 To enable this behavior is very simple, we just need to annotate our method with the **EnableRabbitRetryAndDlq** annotation and pass the nome of the property as an argument.
 
-Note: You also have an option to specify for which exceptions you want to enable the retry and dlq strategy. By default, the value is **Exception.class**, that means that **all exceptions** will be handled. 
+Note: You also have an option to specify which exceptions you want to enable the retry and dlq strategy. By default, the value is **Exception.class**, which means that **all exceptions** will be handled. 
 
 Example:
 ```java
