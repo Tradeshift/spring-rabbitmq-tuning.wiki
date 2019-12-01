@@ -41,7 +41,7 @@ Note: You also have an option to specify for which exceptions you want to enable
 Example:
 ```java
 @RabbitListener(containerFactory = "some-event", queues = "${spring.rabbitmq.custom.some-event.queue}")
-@EnableRabbitRetryAndDlq(event = "some-event", exceptions = { IllegalArgumentException.class, RuntimeException.class })
+@EnableRabbitRetryAndDlq(event = "some-event", retryWhen = { IllegalArgumentException.class, RuntimeException.class }, discardWhen = { NullPointerException.class }, directToDlqWhen = NumberFormatException.class)
 public void onMessage(Message message) {
     ...
 }
