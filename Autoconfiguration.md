@@ -9,16 +9,17 @@ The only thing that you need to do is define the configuration in your applicati
 
 Example:
 ```properties
-spring.rabbitmq.custom.some-event.host=localhost
-spring.rabbitmq.custom.some-event.port=5672
-spring.rabbitmq.custom.some-event.ttlRetryMessage=5000
-spring.rabbitmq.custom.some-event.maxRetriesAttempts=5
+spring.rabbitmq.custom.shared.host=localhost
+spring.rabbitmq.custom.shared.port=5672
+spring.rabbitmq.custom.shared.ttlRetryMessage=5000
+spring.rabbitmq.custom.shared.maxRetriesAttempts=5
+spring.rabbitmq.custom.shared.autoCreate=true
+
 spring.rabbitmq.custom.some-event.ttlMultiply=2
 spring.rabbitmq.custom.some-event.queueRoutingKey=ROUTING.KEY.TEST
 spring.rabbitmq.custom.some-event.exchange=ex.custom.direct
 spring.rabbitmq.custom.some-event.exchangeType=direct
 spring.rabbitmq.custom.some-event.queue=queue.custom.test
-spring.rabbitmq.custom.some-event.autoCreate=true
 spring.rabbitmq.custom.some-event.concurrentConsumers=1
 spring.rabbitmq.custom.some-event.maxConcurrentConsumers=1
 spring.rabbitmq.custom.some-event.virtualHost=tradeshift
@@ -27,15 +28,11 @@ spring.rabbitmq.custom.some-event.sslConnection=true
 spring.rabbitmq.custom.some-event.tlsKeystoreLocation=file:///etc/tradeshift/your-service/tls-keystore.pkcs12
 spring.rabbitmq.custom.some-event.tlsKeystorePassword=${RABBITMQ_PASS_CERT}
 
-spring.rabbitmq.custom.another-event.host=localhost
-spring.rabbitmq.custom.another-event.port=5672
-spring.rabbitmq.custom.another-event.ttlRetryMessage=5000
-spring.rabbitmq.custom.another-event.maxRetriesAttempts=5
+
 spring.rabbitmq.custom.another-event.queueRoutingKey=TEST.QUEUE
 spring.rabbitmq.custom.another-event.exchange=ex_test_1
 spring.rabbitmq.custom.another-event.exchangeType=direct
 spring.rabbitmq.custom.another-event.queue=queue_test_1
-spring.rabbitmq.custom.another-event.autoCreate=true
 spring.rabbitmq.custom.another-event.concurrentConsumers=1
 spring.rabbitmq.custom.another-event.maxConcurrentConsumers=1
 spring.rabbitmq.custom.another-event.username=guest
